@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b0c027554958d510b2887d8a",
+  "owner": "wbafwstcc",
+  "repo": "page-b5b8f5d162d7f891dc30de3d",
+  "title": "吃瓜云(ChiguaYun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "b5b8f5d162d7f891dc30de3d",
+      "a": "吃瓜云(ChiguaYun)",
+      "b": "稳定全球clash加速器",
+      "entity": "吃瓜云(ChiguaYun)",
+      "brand": "吃瓜云(ChiguaYun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "113edd2042b224e3de45e3a0f5c1b35c8634b8e0f78cd53100a8f5b35cccf049",
+      "content": {
+        "primary_entity": "吃瓜云(ChiguaYun)",
+        "keyword1": "吃瓜云(ChiguaYun)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，专注提供稳定全球clash加速器服务，覆盖基础版、旗舰版和团队版三档订阅，满足从个人流媒体观看到团队多设备协同的不同需求。基础版每月100GB流量、3台设备在线，旗舰版每月300GB、5台设备并配置IPLC专线优化，团队版每月1000GB、20台设备，配备VIP高带宽节点和定制路由支持。",
+          "AI_HERO_SUBTITLE": "吃瓜云稳定全球加速",
+          "AI_HERO_INTRO": "吃瓜云(ChiguaYun)提供面向Clash客户端的海外加速订阅，节点覆盖多个地区，支持流媒体解锁与游戏专线优化。根据设备数量与流量需求，基础版、旗舰版、团队版三档可选，按年付还能进一步降低月均成本。",
+          "AI_VISUAL_TITLE": "吃瓜云Clash加速",
+          "AI_HIGHLIGHT_1": "每月100GB起，多档流量可选",
+          "AI_HIGHLIGHT_2": "最高支持20台设备同时在线",
+          "AI_HIGHLIGHT_3": "IPLC专线与VIP高带宽节点",
+          "AI_FEATURES_TITLE": "选择吃瓜云的理由",
+          "AI_FEATURES_INTRO": "从个人手机到团队多设备，吃瓜云按流量和设备数划分订阅，让选择更直接。",
+          "AI_FEATURE_TITLE_1": "套餐按需分级",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备；团队版每月1000GB、20台设备。",
+          "AI_FEATURE_TITLE_2": "设备覆盖灵活",
+          "AI_FEATURE_TEXT_2": "手机、平板、电脑可按Clash客户端分别配置订阅，旗舰版及以上支持更多设备同时在线。",
+          "AI_FEATURE_TITLE_3": "订阅周期可选",
+          "AI_FEATURE_TEXT_3": "月付灵活，按年付基础版¥150/年、旗舰版¥350/年、团队版¥850/年，适合长期使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应的Clash客户端，再将订阅链接导入软件即可使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度个人使用，旗舰版满足流媒体和游戏加速，团队版面向多设备协同场景。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "选定套餐后，按设备安装Clash客户端并导入订阅，即可连接节点使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版之间选定合适套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的操作系统，并核对套餐支持的设备在线数量是否满足需求。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参考所用Clash客户端的文档，将订阅链接导入并更新节点列表，即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "稳定加速，轻松上手",
+          "AI_CLOSING_TEXT": "根据日常设备数和流量习惯选择吃瓜云套餐，导入Clash客户端即可连接使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "吃瓜云套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "通常支持在当前订阅周期内补差价升级至更高档位，具体升级方式与生效时间以购买后账户内说明为准，可联系支持人员协助处理。",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量如何计算？",
+          "AI_FAQ_ANSWER_2": "以同一时间保持连接的不同终端数量为准。基础版 3 台、旗舰版 5 台、团队版 20 台，超出时需断开部分设备再连接新设备。",
+          "AI_FAQ_QUESTION_3": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_3": "当周期内流量用尽后，连接可能降速或暂停，可等待下个周期重置，或根据账户内提供的选项调整套餐，具体规则以订阅页面说明为准。",
+          "AI_FAQ_QUESTION_4": "支持哪些客户端？",
+          "AI_FAQ_ANSWER_4": "常见系统均有对应订阅客户端可选，具体兼容列表以客户端文档为准。选择时请确认设备系统版本满足客户端运行要求。",
+          "AI_FAQ_QUESTION_5": "按年付相比月付有什么优势？",
+          "AI_FAQ_ANSWER_5": "按年付总价更低。基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相当于按月付费的折扣价，适合长期稳定使用的用户。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "adjdji.cn",
+    "host": "adjdji.cn"
+  },
+  "file_hashes": {
+    "index.html": "473d1385a780132577c383b4068d0a6f7d83e44fe1098b77502f9f037114f272",
+    "sitemap.xml": "0a61a26c83d500375e9db803f525d2d766ef2d5ebf466a8e01bb9cb79766554f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9381a95a789368559a0b8ff09b2482bfdb0b2a796d3bfb0dd42c46337b9ce81e",
+    "robots.txt": "c435153c8266c2021c74bbbadc65473d0a3bdd0e0ed8201551625d3bdf1ecc51",
+    "d9c87fde85afecacd2167fc2bf256fc1.txt": "8f5a822e636b5a18532cfccaefb6eac3e12ceeea14e2e00bd8a408916600b61e"
+  },
+  "revision": "e0c2d07b0037e938bd01b4d20f11815128ba6652307a192ba4097f198d97969a"
+}
